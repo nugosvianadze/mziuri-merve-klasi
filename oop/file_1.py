@@ -110,4 +110,5 @@ class Car(Vehicle):
 
 
 car = Car()
+car_2 = Car()
 car.start()
